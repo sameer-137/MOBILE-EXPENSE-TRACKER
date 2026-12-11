@@ -1,0 +1,6 @@
+{
+  "name": "EXPENSE TRACKER MOBILE",
+  "description": "Mobile-first personal finance and expense tracker with local SQLite storage, category budgets, filtering, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
